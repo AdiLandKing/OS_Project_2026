@@ -216,3 +216,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+#PythonTestFiles
+test_*.py
+
+#Directory where the work files are kept (not the server ones)
+WorkDir/
+
+#Ignoring the made files
+file-client
+file-server
+!*.c
+*.txt
+
+#Ignoring the vsc folder
+.vscode/
